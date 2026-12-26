@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence,
+T01,Normal input,Program processes valid CSV successfully,24 records processed; report generated successfully,PASS,step2_dataset_analysis.png,
+T02,Missing or empty input,Program displays a clear file not found error,"	ERROR: Input file not found","	PASS","	step3_T02_missing_input.png",
+T03,Constraint violation,Program rejects incorrect column names,ERROR: Dataset columns do not match,"	PASS","	step3_T03_constraint_violation.png",

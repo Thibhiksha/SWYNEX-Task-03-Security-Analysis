@@ -1,0 +1,48 @@
+SWYNEX SECURITY ANALYST - DATASET REVIEW
+=======================================================
+Dataset type: Synthetic practice data
+Input file: practice-data (1).csv
+
+1. DATASET OVERVIEW
+------------------------------
+Total records: 24
+Total fields: 6
+Missing values: 0
+Duplicate event IDs: 0
+
+2. SEVERITY DISTRIBUTION
+------------------------------
+high: 10
+low: 10
+medium: 4
+
+3. DECISION DISTRIBUTION
+------------------------------
+allow: 7
+deny: 5
+review: 12
+
+4. EVENT TYPE DISTRIBUTION
+------------------------------
+access_denied: 8
+configuration_change: 11
+login: 5
+
+5. ASSET DISTRIBUTION
+------------------------------
+LAB-01: 8
+LAB-02: 10
+LAB-03: 6
+
+6. DEFENSIVE REVIEW FINDINGS
+------------------------------
+High-severity events marked allow: 2
+These records are review candidates, not confirmed vulnerabilities.
+The authorization policy baseline was not supplied.
+EVENT-0004 | Asset: LAB-02 | Service: Consultation | Event: login
+EVENT-0022 | Asset: LAB-02 | Service: Installation | Event: configuration_change
+
+7. LIMITATIONS
+------------------------------
+No authorization policy or configuration baseline was provided.
+Therefore, high-severity events marked allow require review but cannot be classified as confirmed policy violations.
